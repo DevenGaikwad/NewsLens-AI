@@ -181,6 +181,8 @@ The release scan verifies the dataset ZIP, public model, calibration binding, le
 
 ## Documentation and rights
 
+[Academic project report (PDF)](docs/reports/newslens-ai-academic-report.pdf). Public technical edition covering the application workflow, synthetic benchmark and faculty demonstration evidence.
+
 | Read next | Purpose |
 |---|---|
 | [Dataset card](docs/DATASET_CARD.md) · [dataset package guide](data/synthetic/README.md) | Fictional provenance, split design, package identity, and dataset license. |
